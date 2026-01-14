@@ -1,0 +1,485 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "ten": "Nguyễn Văn Anh",
+      "email": "vana@gmail.com",
+      "matkhau": "123456",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "ten": "Trần Thị An",
+      "email": "tranb@gmail.com",
+      "matkhau": "abcdef",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "ten": "Lê Văn Tú",
+      "email": "levanc@gmail.com",
+      "matkhau": "matkhau123",
+      "role": "user"
+    },
+    {
+      "id": "6aab",
+      "ten": "thanhne",
+      "matkhau": "123",
+      "email": "thanhne123@gmail.com",
+      "role": "user"
+    },
+    {
+      "id": "5c78",
+      "ten": "user",
+      "matkhau": "123",
+      "email": "thanhvp140405@gmail.com",
+      "role": "user"
+    },
+    {
+      "id": "d65e",
+      "ten": "user1",
+      "matkhau": "123",
+      "email": "thanhne234@gmail.com",
+      "role": "user"
+    },
+    {
+      "id": "f5a8",
+      "ten": "Trần Nhựt Thanh",
+      "matkhau": "123",
+      "email": "thanhne129@gmail.com",
+      "role": "admin"
+    },
+    {
+      "id": "a16a",
+      "ten": "user1e",
+      "matkhau": "123",
+      "email": "user12334@gmail.com",
+      "role": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "tendm": "Chó Bảo Vệ"
+    },
+    {
+      "id": "2",
+      "tendm": "Chó Kéo Xe"
+    },
+    {
+      "id": "3",
+      "tendm": "Chó Săn"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "tensp": "Akita",
+      "gia": 15000000,
+      "category_id": 1,
+      "hinh": "akita.png"
+    },
+    {
+      "id": "2",
+      "tensp": "Alabai",
+      "gia": 20000000,
+      "category_id": 1,
+      "hinh": "alabai.png"
+    },
+    {
+      "id": "3",
+      "tensp": "Alaska Giant",
+      "gia": 18000000,
+      "category_id": 2,
+      "hinh": "alaska-giant.png"
+    },
+    {
+      "id": "4",
+      "tensp": "Husky",
+      "gia": 12000000,
+      "category_id": 2,
+      "hinh": "husky.png"
+    },
+    {
+      "id": "5",
+      "tensp": "Kangal",
+      "gia": 25000000,
+      "category_id": 1,
+      "hinh": "kangal.png"
+    },
+    {
+      "id": "6",
+      "tensp": "Labrador",
+      "gia": 20000000,
+      "category_id": 3,
+      "hinh": "labrador.png"
+    },
+    {
+      "id": "7",
+      "tensp": "Alaska",
+      "gia": 16000000,
+      "category_id": 2,
+      "hinh": "alaska.png"
+    },
+    {
+      "id": "8",
+      "tensp": "Border Collie",
+      "gia": 17500000,
+      "category_id": 2,
+      "hinh": "border-collie.png"
+    },
+    {
+      "id": "9",
+      "tensp": "Becgie Hà Lan",
+      "gia": 22500000,
+      "category_id": 2,
+      "hinh": "becgie-ha-lan.png"
+    },
+    {
+      "id": "10",
+      "tensp": "Chihuahua",
+      "gia": 21000000,
+      "category_id": 2,
+      "hinh": "chihuahua.png"
+    },
+    {
+      "id": "11",
+      "tensp": "Eskimo",
+      "gia": 11000000,
+      "category_id": 2,
+      "hinh": "eskimo.png"
+    },
+    {
+      "id": "12",
+      "tensp": "Corgi",
+      "gia": 23000000,
+      "category_id": 2,
+      "hinh": "corgi.png"
+    },
+    {
+      "id": "13",
+      "tensp": "hh",
+      "gia": -1,
+      "category_id": 13,
+      "hinh": "kangal.png"
+    }
+  ],
+  "sizes": [
+    {
+      "id": "1",
+      "tensize": "Chó Con",
+      "price": 0
+    },
+    {
+      "id": "2",
+      "tensize": "Chó Trưởng Thành",
+      "price": -2000000
+    },
+    {
+      "id": "3",
+      "tensize": "Chó Lớn",
+      "price": 5000000
+    }
+  ],
+  "toppings": [
+    {
+      "id": "1",
+      "tentopping": "Tiêm Chủng",
+      "price": 500000
+    },
+    {
+      "id": "2",
+      "tentopping": "Chip Theo Dõi",
+      "price": 1000000
+    },
+    {
+      "id": "3",
+      "tentopping": "Dây Dắt",
+      "price": 200000
+    },
+    {
+      "id": "4",
+      "tentopping": "Thức Ăn Ban Đầu",
+      "price": 300000
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "user_id": "1",
+      "total": 17500000,
+      "tranthai": "Đang xử lý",
+      "ngayhd": "2025-07-24T00:00:00Z",
+      "status": "pending"
+    },
+    {
+      "id": "2",
+      "user_id": "2",
+      "total": 22000000,
+      "tranthai": "Đang xử lý",
+      "ngayhd": "2025-07-24T00:00:00Z",
+      "status": "pending"
+    },
+    {
+      "id": "6f53",
+      "user_id": "6aab",
+      "total": 12000000,
+      "tranthai": "Đang xử lý",
+      "ngayhd": "2025-07-27T14:47:41.206Z"
+    },
+    {
+      "id": "4e52",
+      "user_id": "f5a8",
+      "total": 12000000,
+      "tranthai": "Đã thanh toán",
+      "ngayhd": "2025-08-11T15:20:30.644Z"
+    },
+    {
+      "id": "c22c",
+      "user_id": "f5a8",
+      "total": 12000000,
+      "tranthai": "Đã thanh toán",
+      "ngayhd": "2025-08-11T15:26:45.668Z"
+    },
+    {
+      "id": "01ae",
+      "user_id": "6aab",
+      "total": 12000000,
+      "tranthai": "Đã thanh toán",
+      "ngayhd": "2025-08-14T01:06:34.079Z"
+    },
+    {
+      "id": "05b3",
+      "user_id": "6aab",
+      "total": 20000000,
+      "tranthai": "Đang xử lý",
+      "ngayhd": "2025-08-14T01:07:50.110Z"
+    }
+  ],
+  "order_details": [
+    {
+      "id": "1",
+      "order_id": "1",
+      "product_id": "1",
+      "size_id": "1",
+      "soluongmua": 1,
+      "price": 15000000
+    },
+    {
+      "id": "2",
+      "order_id": "1",
+      "product_id": "4",
+      "size_id": "2",
+      "soluongmua": 1,
+      "price": 10000000
+    },
+    {
+      "id": "3",
+      "order_id": "2",
+      "product_id": "5",
+      "size_id": "1",
+      "soluongmua": 1,
+      "price": 25000000
+    },
+    {
+      "id": "83a6",
+      "order_id": "6f53",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 2,
+      "price": 12000000
+    },
+    {
+      "id": "9e2b",
+      "order_id": "23bb",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 10200000
+    },
+    {
+      "id": "98b8",
+      "order_id": "e9fe",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "b1e3",
+      "order_id": "dede",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "86f9",
+      "order_id": "b2df",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "7d2c",
+      "order_id": "e9be",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "0b83",
+      "order_id": "4eb4",
+      "product_id": "1",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 15000000
+    },
+    {
+      "id": "dca7",
+      "order_id": "4e52",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "2428",
+      "order_id": "c22c",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "id": "b938",
+      "order_id": "4ab5",
+      "product_id": "4",
+      "size_id": null,
+      "soluongmua": 1,
+      "price": 12000000
+    },
+    {
+      "0": {
+        "order_id": "01ae",
+        "product_id": "4",
+        "size_id": null,
+        "soluongmua": 1,
+        "price": 12000000
+      },
+      "id": "7ebb"
+    },
+    {
+      "0": {
+        "order_id": "05b3",
+        "product_id": "6",
+        "size_id": null,
+        "soluongmua": 1,
+        "price": 20000000
+      },
+      "id": "42d9"
+    }
+  ],
+  "order_detail_toppings": [
+    {
+      "id": "1",
+      "order_detail_id": "1",
+      "topping_id": "1"
+    },
+    {
+      "id": "2",
+      "order_detail_id": "1",
+      "topping_id": "2"
+    },
+    {
+      "id": "3",
+      "order_detail_id": "2",
+      "topping_id": "3"
+    },
+    {
+      "id": "4",
+      "order_detail_id": "3",
+      "topping_id": "4"
+    },
+    {
+      "id": "be52",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "fce0",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "fc96",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "4d9f",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "c43e",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "a935",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "171d",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "0a7f",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "7303",
+      "order_detail_id": null,
+      "topping_id": null
+    },
+    {
+      "id": "9b2a"
+    },
+    {
+      "id": "3b8d"
+    }
+  ],
+  "cart": [],
+  "reviews": [
+    {
+      "id": "1",
+      "user_id": "6aab",
+      "product_id": "4",
+      "comment": "Sản phẩm rất tốt, giao hàng nhanh!",
+      "rating": 4,
+      "createdAt": "2025-08-10T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "user_id": "5c78",
+      "product_id": "1",
+      "comment": "Chất lượng ổn, giá hơi cao.",
+      "rating": 3,
+      "createdAt": "2025-08-11T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "user_id": "f5a8",
+      "product_id": "5",
+      "comment": "Tuyệt vời, sẽ mua lại!",
+      "rating": 5,
+      "createdAt": "2025-08-12T09:15:00Z"
+    }
+  ]
+}

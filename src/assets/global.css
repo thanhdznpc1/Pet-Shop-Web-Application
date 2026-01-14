@@ -1,0 +1,28 @@
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Raleway', sans-serif;
+  color: #333;
+  background: #fff;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.btn {
+  background: #d2691e;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background 0.4s, transform 0.3s;
+}
+.btn:hover {
+  background: #a0522d;
+  transform: scale(1.05);
+}
